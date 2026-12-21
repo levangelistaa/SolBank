@@ -1,4 +1,4 @@
-﻿namespace PraticaBackEnd;
+﻿namespace PraticaBackEnd.Services;
 public class BankOperations
 {
 

@@ -1,4 +1,6 @@
-﻿namespace PraticaBackEnd;
+﻿using PraticaBackEnd.Services;
+
+namespace PraticaBackEnd.Presentation;
 public class BankTerminal
 {
 

@@ -1,4 +1,4 @@
-﻿namespace PraticaBackEnd;
+﻿namespace PraticaBackEnd.Domain.Entities;
 
 public class Customer : Person
 {
