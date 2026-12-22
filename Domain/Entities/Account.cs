@@ -1,0 +1,8 @@
+﻿namespace PraticaBackEnd.Domain.Entities;
+public class Account
+{
+    public int Id { get; private set; }
+    public string AccountNumber { get; private set; }
+    public decimal Balance { get; private set; }
+    public Customer CustomerAccount { get; private set; }
+}
