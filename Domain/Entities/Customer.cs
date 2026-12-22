@@ -2,14 +2,14 @@
 
 public class Customer : Person
 {
-    private List<string> accounts;
-    private bool isActive;
-    private DateOnly registrationDate;
-    public Customer(string name, int age, string email, string password)
+    public List<Account> Accounts { get; private set; }
+    private bool IsActive { get; set; }
+    private DateTime RegistrationDate { get; set; }
+
+    public Customer(int id, string name, int age, string email, string password, DateTime registrationDate) : base(id, name, age, email, password)
     {
-        this.name = name;
-        this.age = age;
-        this.email = email;
-        this.password = password;
+        this.RegistrationDate = registrationDate;
+        IsActive = false;
     }
+
 }
