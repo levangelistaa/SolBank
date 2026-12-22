@@ -2,9 +2,14 @@
 
 public class Employee : Person
 {
-    public Employee(string name, int idade)
+    private string position;
+    private decimal salary;
+    private DateOnly hireDate;
+    public Employee(string name, int age, string email, string password)
     {
         this.name = name;
-        this.idade = idade;
+        this.age = age;
+        this.email = email;
+        this.password = password;
     }
 }
