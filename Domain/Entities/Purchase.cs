@@ -10,8 +10,13 @@ public class Purchase
     public int Parcelas { get; private set; }
     public string Status { get; private set; }
 
-    public Purchase(int id, Store storePurchase, Card cardPurchase, decimal amount, DateTime datePurchase, int parcelas)
+    public Purchase(int id, Store storePurchase, Card cardPurchase, decimal amount, int parcelas)
     {
-        Status = "Em análise";
+        Id = id;
+        StorePurchase = storePurchase;
+        CardPurchase = cardPurchase;
+        Amount = amount;
+        Parcelas = parcelas;
+        DatePurchase = DateTime.Now;
     }
 }

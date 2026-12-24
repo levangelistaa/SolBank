@@ -10,6 +10,10 @@ public class Store
 
     public Store(int id, string name, string cnpj, string adress)
     {
+        Id = id;
+        Name = name;
+        Cnpj = cnpj;
+        Adress = adress;
         IsActive = true;
     }
 }
