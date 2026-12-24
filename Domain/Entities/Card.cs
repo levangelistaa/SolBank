@@ -11,4 +11,12 @@ public class Card
     public decimal CreditLimit { get; private set; }
     public decimal AvailableLimit { get; private set; }
     public Purchase HistoryPurchase { get; private set; }
+
+    public Card(int id, int cardNumber, string cardType, Account cardAccount)
+    {
+        Id = id;
+        CardNumber = cardNumber;
+        CardType = cardType;
+        CardAccount = cardAccount;
+    }
 }
