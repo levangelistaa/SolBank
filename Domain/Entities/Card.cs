@@ -12,7 +12,7 @@ public class Card
     public Account CardAccount { get; private set; }
     public decimal CreditLimit { get; private set; }
     public decimal AvailableLimit { get; private set; }
-    public List<Purchase> HistoryPurchase { get; private set; }
+    public List<Purchase> HistoryPurchase { get; private set; } = new();
 
     public Card(int id, string cardNumber, CardType cardType, Account cardAccount)
     {
