@@ -2,7 +2,7 @@
 
 public class Customer : Person
 {
-    public List<Account> Accounts { get; private set; }
+    public List<Account> Accounts { get; private set; } = new();
     private bool IsActive { get; set; }
     private DateTime RegistrationDate { get; set; }
 
