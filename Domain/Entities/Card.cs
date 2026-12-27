@@ -14,11 +14,24 @@ public class Card
     public decimal AvailableLimit { get; private set; }
     public List<Purchase> HistoryPurchase { get; private set; } = new();
 
-    public Card(int id, string cardNumber, CardType cardType, Account cardAccount)
+    public Card(int id, string cardNumber, CardType cardType, Account cardAccount,
+            DateOnly expirationDate, decimal creditLimit = 0)
     {
         Id = id;
         CardNumber = cardNumber;
         CardType = cardType;
         CardAccount = cardAccount;
+        ExpirationDate = expirationDate;
+
+        if (cardType == CardType.Credit && creditLimit > 0)
+        {
+            CreditLimit = creditLimit;
+        }
+        else
+        {
+            CreditLimit = 0;
+        }
+
+        AvailableLimit = CreditLimit;
     }
 }
