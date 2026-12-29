@@ -12,7 +12,7 @@ public class Transaction
     public Account? DestinationAccount { get; private set; }
     public string Status { get; private set; }
 
-    public Transaction(int id, string type, decimal amount, string originAccount, string destinationAccount)
+    public Transaction(int id, TransactionType type, decimal amount, Account? originAccount, Account? destinationAccount)
     {
         Id = id;
         Type = type;
